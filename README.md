@@ -2,7 +2,7 @@
 <h3 align="center">💻 Aspiring IT Professional | 🌐 Web Developer | 🎨 UI/UX Designer</h3>
 
 <p align="center">
-  <a href="https://about-alas.onrender.com](https://about-alas-h6j6.onrender.com/About" target="_blank">
+  <a href="https://about-alas-h6j6.onrender.com/About" target="_blank">
     🌟 Visit My Portfolio
   </a>
 </p>
